@@ -1,0 +1,2 @@
+Algorithme;Type_Donnees;Taille_n;Configuration;Temps_Moyen_s;Tri_Correct;Repetitions
+Tri Rapide;int;1000;Aléatoire;0.000125;OUI;3

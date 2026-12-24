@@ -1,0 +1,127 @@
+Algorithme;Type_Donnees;Taille_n;Configuration;Temps_Moyen_s;Tri_Correct;Repetitions
+Tri Sélection;int;100;Aléatoire;0.000029;OUI;3
+Tri Insertion;int;100;Aléatoire;0.000015;OUI;3
+Tri Bulles;int;100;Aléatoire;0.000026;OUI;3
+Tri Shell;int;100;Aléatoire;0.000018;OUI;3
+Tri Fusion;int;100;Aléatoire;0.000017;OUI;3
+Tri Rapide;int;100;Aléatoire;0.000015;OUI;3
+Tri Sélection;int;500;Aléatoire;0.000997;OUI;3
+Tri Insertion;int;500;Aléatoire;0.000643;OUI;3
+Tri Bulles;int;500;Aléatoire;0.001068;OUI;3
+Tri Shell;int;500;Aléatoire;0.000129;OUI;3
+Tri Fusion;int;500;Aléatoire;0.000066;OUI;3
+Tri Rapide;int;500;Aléatoire;0.000079;OUI;3
+Tri Sélection;int;1000;Aléatoire;0.003072;OUI;3
+Tri Insertion;int;1000;Aléatoire;0.001339;OUI;3
+Tri Bulles;int;1000;Aléatoire;0.002283;OUI;3
+Tri Shell;int;1000;Aléatoire;0.000312;OUI;3
+Tri Fusion;int;1000;Aléatoire;0.000135;OUI;3
+Tri Rapide;int;1000;Aléatoire;0.000093;OUI;3
+Tri Sélection;int;5000;Aléatoire;0.073121;OUI;3
+Tri Insertion;int;5000;Aléatoire;0.032504;OUI;3
+Tri Bulles;int;5000;Aléatoire;0.062701;OUI;3
+Tri Shell;int;5000;Aléatoire;0.001334;OUI;3
+Tri Fusion;int;5000;Aléatoire;0.000820;OUI;3
+Tri Rapide;int;5000;Aléatoire;0.000675;OUI;3
+Tri Sélection;int;10000;Aléatoire;0.290239;OUI;3
+Tri Insertion;int;10000;Aléatoire;0.133177;OUI;3
+Tri Bulles;int;10000;Aléatoire;0.271264;OUI;3
+Tri Shell;int;10000;Aléatoire;0.002745;OUI;3
+Tri Fusion;int;10000;Aléatoire;0.001758;OUI;3
+Tri Rapide;int;10000;Aléatoire;0.001469;OUI;3
+Tri Shell;int;50000;Aléatoire;0.015022;OUI;3
+Tri Fusion;int;50000;Aléatoire;0.011331;OUI;3
+Tri Rapide;int;50000;Aléatoire;0.007175;OUI;3
+Tri Shell;int;100000;Aléatoire;0.035248;OUI;3
+Tri Fusion;int;100000;Aléatoire;0.021576;OUI;3
+Tri Rapide;int;100000;Aléatoire;0.015201;OUI;3
+Tri Sélection;int;100;Déjà trié;0.000055;OUI;3
+Tri Insertion;int;100;Déjà trié;0.000001;OUI;3
+Tri Bulles;int;100;Déjà trié;0.000000;OUI;3
+Tri Shell;int;100;Déjà trié;0.000004;OUI;3
+Tri Fusion;int;100;Déjà trié;0.000014;OUI;3
+Tri Rapide;int;100;Déjà trié;0.000006;OUI;3
+Tri Sélection;int;500;Déjà trié;0.000718;OUI;3
+Tri Insertion;int;500;Déjà trié;0.000005;OUI;3
+Tri Bulles;int;500;Déjà trié;0.000002;OUI;3
+Tri Shell;int;500;Déjà trié;0.000046;OUI;3
+Tri Fusion;int;500;Déjà trié;0.000034;OUI;3
+Tri Rapide;int;500;Déjà trié;0.000014;OUI;3
+Tri Sélection;int;1000;Déjà trié;0.002901;OUI;3
+Tri Insertion;int;1000;Déjà trié;0.000010;OUI;3
+Tri Bulles;int;1000;Déjà trié;0.000002;OUI;3
+Tri Shell;int;1000;Déjà trié;0.000051;OUI;3
+Tri Fusion;int;1000;Déjà trié;0.000144;OUI;3
+Tri Rapide;int;1000;Déjà trié;0.000030;OUI;3
+Tri Sélection;int;5000;Déjà trié;0.076435;OUI;3
+Tri Insertion;int;5000;Déjà trié;0.000086;OUI;3
+Tri Bulles;int;5000;Déjà trié;0.000010;OUI;3
+Tri Shell;int;5000;Déjà trié;0.000531;OUI;3
+Tri Fusion;int;5000;Déjà trié;0.000430;OUI;3
+Tri Rapide;int;5000;Déjà trié;0.000318;OUI;3
+Tri Sélection;int;10000;Déjà trié;0.290818;OUI;3
+Tri Insertion;int;10000;Déjà trié;0.000170;OUI;3
+Tri Bulles;int;10000;Déjà trié;0.000020;OUI;3
+Tri Shell;int;10000;Déjà trié;0.000767;OUI;3
+Tri Fusion;int;10000;Déjà trié;0.001034;OUI;3
+Tri Rapide;int;10000;Déjà trié;0.000751;OUI;3
+Tri Shell;int;50000;Déjà trié;0.004291;OUI;3
+Tri Fusion;int;50000;Déjà trié;0.004984;OUI;3
+Tri Rapide;int;50000;Déjà trié;0.002234;OUI;3
+Tri Shell;int;100000;Déjà trié;0.008610;OUI;3
+Tri Fusion;int;100000;Déjà trié;0.010203;OUI;3
+Tri Rapide;int;100000;Déjà trié;0.005205;OUI;3
+Tri Sélection;int;100;Décroissant;0.000028;OUI;3
+Tri Insertion;int;100;Décroissant;0.000028;OUI;3
+Tri Bulles;int;100;Décroissant;0.000054;OUI;3
+Tri Shell;int;100;Décroissant;0.000006;OUI;3
+Tri Fusion;int;100;Décroissant;0.000012;OUI;3
+Tri Rapide;int;100;Décroissant;0.000005;OUI;3
+Tri Sélection;int;500;Décroissant;0.000732;OUI;3
+Tri Insertion;int;500;Décroissant;0.000669;OUI;3
+Tri Bulles;int;500;Décroissant;0.000668;OUI;3
+Tri Shell;int;500;Décroissant;0.000070;OUI;3
+Tri Fusion;int;500;Décroissant;0.000068;OUI;3
+Tri Rapide;int;500;Décroissant;0.000022;OUI;3
+Tri Sélection;int;1000;Décroissant;0.002905;OUI;3
+Tri Insertion;int;1000;Décroissant;0.002642;OUI;3
+Tri Bulles;int;1000;Décroissant;0.002662;OUI;3
+Tri Shell;int;1000;Décroissant;0.000156;OUI;3
+Tri Fusion;int;1000;Décroissant;0.000074;OUI;3
+Tri Rapide;int;1000;Décroissant;0.000048;OUI;3
+Tri Sélection;int;5000;Décroissant;0.073137;OUI;3
+Tri Insertion;int;5000;Décroissant;0.066066;OUI;3
+Tri Bulles;int;5000;Décroissant;0.065863;OUI;3
+Tri Shell;int;5000;Décroissant;0.000631;OUI;3
+Tri Fusion;int;5000;Décroissant;0.000437;OUI;3
+Tri Rapide;int;5000;Décroissant;0.000277;OUI;3
+Tri Sélection;int;10000;Décroissant;0.290666;OUI;3
+Tri Insertion;int;10000;Décroissant;0.263020;OUI;3
+Tri Bulles;int;10000;Décroissant;0.263704;OUI;3
+Tri Shell;int;10000;Décroissant;0.001393;OUI;3
+Tri Fusion;int;10000;Décroissant;0.001275;OUI;3
+Tri Rapide;int;10000;Décroissant;0.000797;OUI;3
+Tri Shell;int;50000;Décroissant;0.006591;OUI;3
+Tri Fusion;int;50000;Décroissant;0.004758;OUI;3
+Tri Rapide;int;50000;Décroissant;0.003641;OUI;3
+Tri Shell;int;100000;Décroissant;0.012169;OUI;3
+Tri Fusion;int;100000;Décroissant;0.010188;OUI;3
+Tri Rapide;int;100000;Décroissant;0.007510;OUI;3
+Tri Sélection;float;10000;Aléatoire;0.348344;OUI;3
+Tri Insertion;float;10000;Aléatoire;0.091667;OUI;3
+Tri Bulles;float;10000;Aléatoire;0.179690;OUI;3
+Tri Shell;float;10000;Aléatoire;0.001539;OUI;3
+Tri Fusion;float;10000;Aléatoire;0.001330;OUI;3
+Tri Rapide;float;10000;Aléatoire;0.001402;OUI;3
+Tri Sélection;double;10000;Aléatoire;0.236565;OUI;3
+Tri Insertion;double;10000;Aléatoire;0.082308;OUI;3
+Tri Bulles;double;10000;Aléatoire;0.172665;OUI;3
+Tri Shell;double;10000;Aléatoire;0.001901;OUI;3
+Tri Fusion;double;10000;Aléatoire;0.001496;OUI;3
+Tri Rapide;double;10000;Aléatoire;0.000989;OUI;3
+Tri Sélection;char;10000;Aléatoire;0.166080;OUI;3
+Tri Insertion;char;10000;Aléatoire;0.083244;OUI;3
+Tri Bulles;char;10000;Aléatoire;0.167067;OUI;3
+Tri Shell;char;10000;Aléatoire;0.001418;OUI;3
+Tri Fusion;char;10000;Aléatoire;0.001361;OUI;3
+Tri Rapide;char;10000;Aléatoire;0.000538;OUI;3

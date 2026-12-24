@@ -1,0 +1,17 @@
+# Binaires et compilation C
+*.exe
+*.o
+*.obj
+*.dll
+*.a
+
+# Journaux et sorties générées
+*.log
+export/*.csv
+export/*.png
+
+# Dossiers éditeurs / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

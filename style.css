@@ -1,0 +1,1945 @@
+/* ══════════════════════════════════════════════════════════════════════
+   StructC — Minimalist Native UI Theme (GTK4 + Cairo)
+   ══════════════════════════════════════════════════════════════════════ */
+
+* {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", "Segoe UI", sans-serif;
+    -gtk-secondary-caret-color: #007AFF;
+}
+
+/* ─── MODE CLAIR (Par défaut) ─────────────────────────────────────── */
+window {
+    background-color: #F5F5F7;
+    color: #1D1D1F;
+}
+
+/* Barre de titre épurée & minimaliste (hauteur compacte macOS 38-40px) */
+headerbar {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E5E5EA;
+    color: #1D1D1F;
+    min-height: 38px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+headerbar windowhandle {
+    min-height: 38px;
+    padding: 0;
+    margin: 0;
+}
+
+headerbar box {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* Logo & Marque StructC au centre */
+.app-logo-pic {
+    border-radius: 4px;
+    margin: 0;
+    padding: 0;
+    min-width: 22px;
+    min-height: 22px;
+}
+
+.app-name {
+    font-size: 14px;
+    font-weight: 800;
+    color: #1D1D1F;
+    letter-spacing: -0.2px;
+    margin: 0;
+    padding: 0;
+}
+
+.theme-dark .app-name {
+    color: #FFFFFF;
+}
+
+/* Boutons de contrôle fenêtre à droite */
+.win-ctrl-box {
+    margin-left: 8px;
+}
+
+.win-btn {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    color: #3A3A3C;
+    font-size: 12px;
+    font-weight: 700;
+    min-width: 28px;
+    min-height: 26px;
+    padding: 1px 4px;
+    box-shadow: none;
+    outline: none;
+}
+
+.win-btn label {
+    color: #3A3A3C;
+    font-weight: 700;
+}
+
+.win-btn:hover {
+    background-color: #E5E5EA;
+    color: #1D1D1F;
+}
+
+.win-btn:hover label {
+    color: #1D1D1F;
+}
+
+.win-btn-close:hover {
+    background-color: #FF3B30;
+    border-color: #FF3B30;
+    color: #FFFFFF;
+}
+
+.win-btn-close:hover label {
+    color: #FFFFFF;
+}
+
+/* Boutons d'options à gauche */
+.options-box {
+    margin-right: 8px;
+}
+
+.btn-option {
+    background-color: #F5F5F7;
+    border: 1px solid #E5E5EA;
+    border-radius: 6px;
+    color: #1D1D1F;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    min-height: 26px;
+}
+
+.btn-option:hover {
+    background-color: #E5E5EA;
+    border-color: #D2D2D7;
+}
+
+dropdown.lang-dropdown,
+dropdown.lang-dropdown:hover,
+dropdown.lang-dropdown:focus,
+dropdown.lang-dropdown:focus-within {
+    background: transparent;
+    border: none;
+    padding: 0;
+    outline: none;
+    box-shadow: none;
+}
+
+.lang-dropdown > button,
+.lang-dropdown button {
+    background-color: #F5F5F7;
+    color: #1D1D1F;
+    border: 1px solid #E5E5EA;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    min-height: 26px;
+    outline: none;
+    box-shadow: none;
+}
+
+.lang-dropdown > button:hover,
+.lang-dropdown > button:focus,
+.lang-dropdown > button:focus-visible,
+.lang-dropdown button:hover,
+.lang-dropdown button:focus,
+.lang-dropdown button:focus-visible {
+    background-color: #E5E5EA;
+    border-color: #D2D2D7;
+    outline: none;
+    box-shadow: none;
+}
+
+/* ─── PANNEAUX & CARTES STYLE MACOS ───────────────────────────────── */
+.panel-left {
+    background-color: #F5F5F7;
+    border-right: 1px solid #E5E5EA;
+    min-width: 305px;
+}
+
+.panel-left-listes {
+    background-color: #F5F5F7;
+    border-right: 1px solid #E5E5EA;
+    min-width: 295px;
+}
+
+.panel-left-listes .macos-card {
+    padding: 8px 11px;
+    margin-bottom: 0px;
+}
+
+.panel-left-listes .section-header {
+    margin-top: 0px;
+    margin-bottom: 4px;
+}
+
+.panel-middle {
+    background-color: #FFFFFF;
+    border-right: 1px solid #E5E5EA;
+}
+
+.panel-right {
+    background-color: #F5F5F7;
+    min-width: 290px;
+}
+
+.macos-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5EA;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    padding: 12px 14px;
+    margin-bottom: 10px;
+}
+
+.section-header {
+    font-size: 11px;
+    font-weight: 800;
+    color: #86868B;
+    letter-spacing: 0.6px;
+    margin-top: 6px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.field-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #6E6E73;
+    margin-top: 6px;
+    margin-bottom: 2px;
+}
+
+/* Contrôles de saisie (Inputs & Dropdowns) */
+combobox,
+dropdown {
+    background-color: #FFFFFF;
+    border: 1px solid #D2D2D7;
+    border-radius: 8px;
+    color: #1D1D1F;
+    padding: 4px 10px;
+    font-size: 12px;
+}
+
+combobox:focus,
+dropdown:focus {
+    border-color: #007AFF;
+    outline: none;
+}
+
+entry {
+    background-color: #FFFFFF;
+    border: 1px solid #D2D2D7;
+    border-radius: 8px;
+    color: #1D1D1F;
+    font-size: 12px;
+    padding: 5px 10px;
+}
+
+entry:focus {
+    border-color: #007AFF;
+}
+
+/* Cartes des algorithmes de tri */
+.algo-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5EA;
+    border-radius: 8px;
+    padding: 6px 10px;
+    margin-bottom: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.algo-card:hover {
+    border-color: #007AFF;
+}
+
+.algo-badge-complexity {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 6px;
+    margin-left: 6px;
+}
+
+.comp-n2 {
+    background-color: #FFECEB;
+    color: #FF3B30;
+    border: 1px solid #FFD5D2;
+}
+
+.comp-nlogn {
+    background-color: #E8F8EE;
+    color: #34C759;
+    border: 1px solid #C5F0D2;
+}
+
+.comp-nshell {
+    background-color: #FFF6E5;
+    color: #FF9500;
+    border: 1px solid #FFE4B8;
+}
+
+.btn-algo-solo {
+    background-color: #F5F5F7;
+    border: 1px solid #D2D2D7;
+    border-radius: 6px;
+    color: #1D1D1F;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 8px;
+}
+
+.btn-algo-solo:hover {
+    background-color: #007AFF;
+    color: #FFFFFF;
+    border-color: #007AFF;
+}
+
+/* ─── BOUTON PRINCIPAL D'EXÉCUTION (CONTRASTE ÉLEVÉ & VISIBILITÉ) ─── */
+.btn-lancer {
+    background: #007AFF;
+    background-color: #007AFF;
+    background-image: none;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 800;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 16px;
+    min-height: 38px;
+    box-shadow: 0 3px 8px rgba(0, 122, 255, 0.4);
+}
+
+.btn-lancer label,
+.theme-dark .btn-lancer,
+.theme-dark .btn-lancer label {
+    color: #FFFFFF;
+    font-weight: 800;
+}
+
+.theme-dark .btn-lancer {
+    background: #007AFF;
+    background-color: #007AFF;
+}
+
+.btn-lancer:hover,
+.theme-dark .btn-lancer:hover {
+    background: #0062CC;
+    background-color: #0062CC;
+    color: #FFFFFF;
+}
+
+.btn-lancer:disabled {
+    background-color: #D2D2D7;
+    color: #86868B;
+    box-shadow: none;
+}
+
+.btn-lancer:disabled label {
+    color: #86868B;
+}
+
+/* ─── BOUTONS DE CONTRÔLE (STOPPER / RÉINITIALISER / QUITTER) ─── */
+.btn-quitter-hdr {
+    color: #FF3B30;
+    border-color: #FF3B30;
+}
+
+.btn-quitter-hdr label {
+    color: #FF3B30;
+    font-weight: 700;
+}
+
+.btn-quitter-hdr:hover {
+    background-color: #FF3B30;
+}
+
+.btn-quitter-hdr:hover label {
+    color: #FFFFFF;
+}
+
+.btn-quit-sidebar {
+    background-color: #FFECEB;
+    border: 1px solid #FF3B30;
+    border-radius: 8px;
+    padding: 7px 14px;
+}
+
+.btn-quit-sidebar label {
+    color: #FF3B30;
+    font-weight: 700;
+}
+
+.btn-quit-sidebar:hover {
+    background-color: #FF3B30;
+}
+
+.btn-quit-sidebar:hover label {
+    color: #FFFFFF;
+}
+
+.btn-stop {
+    background-color: #FFF6E5;
+    border: 1px solid #FCD34D;
+    color: #92400E;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 6px;
+    padding: 5px 10px;
+    min-height: 30px;
+}
+
+.btn-stop label {
+    color: #92400E;
+    font-weight: 700;
+}
+
+.btn-stop:hover {
+    background-color: #FDE68A;
+}
+
+.btn-cancel {
+    background-color: #FEF2F2;
+    border: 1px solid #FECACA;
+    color: #B91C1C;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 6px;
+    padding: 5px 10px;
+    min-height: 30px;
+}
+
+.btn-cancel label {
+    color: #B91C1C;
+    font-weight: 700;
+}
+
+.btn-cancel:hover {
+    background-color: #FEE2E2;
+}
+
+/* Bouton Générer */
+.btn-generer {
+    background-color: #F5F5F7;
+    border: 1px solid #D2D2D7;
+    color: #1D1D1F;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 8px;
+    padding: 8px 14px;
+    min-height: 34px;
+}
+
+.btn-generer:hover {
+    background-color: #E5E5EA;
+}
+
+.btn-action {
+    background-color: #FFFFFF;
+    border: 1px solid #D2D2D7;
+    border-radius: 8px;
+    color: #1D1D1F;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 5px 12px;
+    min-height: 28px;
+}
+
+.btn-action:hover {
+    background-color: #F5F5F7;
+    border-color: #86868B;
+}
+
+.btn-nav {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5EA;
+    border-radius: 6px;
+    color: #1D1D1F;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 8px;
+    min-height: 26px;
+}
+
+.btn-nav:hover {
+    background-color: #E5E5EA;
+}
+
+/* Chronomètre & Statut */
+.timer-badge {
+    background-color: #1D1D1F;
+    color: #FFFFFF;
+    font-family: "SF Mono", "Consolas", monospace;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 8px;
+    margin-top: 8px;
+}
+
+.status-badge {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 6px;
+}
+
+.status-ok {
+    background-color: #E8F8EE;
+    color: #34C759;
+    border: 1px solid #C5F0D2;
+}
+
+.status-warn {
+    background-color: #FFF6E5;
+    color: #FF9500;
+    border: 1px solid #FFE4B8;
+}
+
+/* Tableau des résultats des tris */
+.results-table-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5EA;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    margin: 8px 10px;
+}
+
+.results-table-header {
+    background-color: #F5F5F7;
+    font-size: 11px;
+    font-weight: 700;
+    color: #86868B;
+    padding: 6px 10px;
+    border-bottom: 1px solid #E5E5EA;
+}
+
+.results-row {
+    border-bottom: 1px solid #F5F5F7;
+    padding: 4px 10px;
+}
+
+.results-row:hover {
+    background-color: #F8F9FA;
+}
+
+.results-cell {
+    font-size: 11px;
+    color: #1D1D1F;
+    padding: 3px 6px;
+}
+
+.results-cell-time {
+    font-family: "SF Mono", "Consolas", monospace;
+    font-weight: 700;
+    color: #007AFF;
+}
+
+.results-cell-ok {
+    color: #34C759;
+    font-weight: 700;
+}
+
+/* Badges horizontaux de temps sous le graphe */
+.time-pill {
+    background-color: #F5F5F7;
+    border: 1px solid #E5E5EA;
+    border-radius: 6px;
+    padding: 3px 8px;
+    margin-right: 6px;
+    margin-bottom: 4px;
+}
+
+.time-pill-name {
+    font-size: 11px;
+    font-weight: 600;
+    color: #6E6E73;
+}
+
+.time-pill-val {
+    font-family: "SF Mono", "Consolas", monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: #007AFF;
+    margin-left: 4px;
+}
+
+/* Explorateur */
+.explorer-scrolled {
+    border: 1px solid #E5E5EA;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+}
+
+.explorer-row {
+    min-height: 22px;
+}
+
+.explorer-header {
+    background-color: #F5F5F7;
+    font-size: 11px;
+    font-weight: 700;
+    color: #86868B;
+    padding: 5px 8px;
+    border-bottom: 1px solid #E5E5EA;
+}
+
+.explorer-cell-idx {
+    font-family: "SF Mono", "Consolas", monospace;
+    font-size: 11px;
+    font-weight: 600;
+    color: #86868B;
+    padding: 3px 8px;
+    border-bottom: 1px solid #F5F5F7;
+}
+
+.explorer-cell-val {
+    font-family: "SF Mono", "Consolas", monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: #1D1D1F;
+    padding: 3px 8px;
+    border-bottom: 1px solid #F5F5F7;
+}
+
+.explorer-cell-sorted {
+    color: #34C759;
+}
+
+/* Dialogue d'aide */
+.help-dialog {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.help-text {
+    font-size: 12.5px;
+    color: #1D1D1F;
+    line-height: 1.5;
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   MODE SOMBRE (DARK APPEARANCE)
+   ══════════════════════════════════════════════════════════════════════ */
+window.theme-dark,
+.theme-dark {
+    background-color: #1C1C1E;
+    color: #F5F5F7;
+}
+
+.theme-dark headerbar,
+headerbar.theme-dark {
+    background-color: #1E1E20;
+    background-image: none;
+    box-shadow: none;
+    border-bottom: 1px solid #3A3A3C;
+    color: #F5F5F7;
+}
+
+.theme-dark headerbar windowhandle,
+.theme-dark headerbar .app-name,
+.theme-dark headerbar image,
+headerbar.theme-dark windowhandle,
+headerbar.theme-dark .app-name,
+headerbar.theme-dark image {
+    background-color: transparent;
+    background-image: none;
+    color: #F5F5F7;
+}
+
+.theme-dark windowcontrols button,
+headerbar.theme-dark windowcontrols button,
+.theme-dark .win-btn,
+headerbar.theme-dark .win-btn {
+    background-color: transparent;
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid transparent;
+    color: #F5F5F7;
+}
+
+.theme-dark windowcontrols button label,
+.theme-dark windowcontrols button image,
+.theme-dark .win-btn label,
+.theme-dark .win-btn image {
+    background-color: transparent;
+    background-image: none;
+    color: #F5F5F7;
+}
+
+.theme-dark windowcontrols button:hover,
+headerbar.theme-dark windowcontrols button:hover,
+.theme-dark .win-btn:hover,
+headerbar.theme-dark .win-btn:hover {
+    background-color: #3A3A3C;
+    background-image: none;
+    border-color: #48484A;
+    color: #F5F5F7;
+}
+
+.theme-dark windowcontrols button:hover label,
+.theme-dark .win-btn:hover label {
+    color: #F5F5F7;
+}
+
+.theme-dark windowcontrols button.close:hover,
+.theme-dark .win-btn-close:hover,
+headerbar.theme-dark .win-btn-close:hover {
+    background-color: #FF453A;
+    background-image: none;
+    border-color: #FF453A;
+    color: #FFFFFF;
+}
+
+.theme-dark windowcontrols button.close:hover label,
+.theme-dark .win-btn-close:hover label {
+    color: #FFFFFF;
+}
+
+.theme-dark .panel-left,
+.theme-dark .panel-left-listes,
+.theme-dark .panel-right {
+    background-color: #242426;
+    border-color: #3A3A3C;
+}
+
+.theme-dark .panel-middle {
+    background-color: #1C1C1E;
+    border-color: #3A3A3C;
+}
+
+.theme-dark .macos-card,
+.theme-dark .results-table-card {
+    background-color: #2C2C2E;
+    background-image: none;
+    border-color: #3A3A3C;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.theme-dark .algo-card {
+    background-color: #2C2C2E;
+    background-image: none;
+    border-color: #3A3A3C;
+    box-shadow: none;
+}
+
+.theme-dark .app-tagline,
+.theme-dark .field-label,
+.theme-dark .section-header {
+    background-color: transparent;
+    color: #A1A1A6;
+}
+
+/* Force labels/boxes/cellviews inside controls to stay transparent (no black box behind text) */
+.theme-dark button > label,
+.theme-dark button > box,
+.theme-dark button > box > label,
+.theme-dark togglebutton > label,
+.theme-dark togglebutton > box,
+.theme-dark menubutton > button > label,
+.theme-dark menubutton > button > box,
+.theme-dark menubutton > button > box > label,
+.theme-dark dropdown > button > box,
+.theme-dark dropdown > button > box > label,
+.theme-dark dropdown > button cellview,
+.theme-dark dropdown > button label,
+.theme-dark combobox button > box,
+.theme-dark combobox button cellview,
+.theme-dark combobox button label,
+.theme-dark popover label,
+.theme-dark popover box {
+    background-color: transparent;
+    background-image: none;
+}
+
+/* Base dark controls: standard buttons, dropdowns, comboboxes, menubuttons, entries, spinbuttons */
+.theme-dark button,
+.theme-dark togglebutton,
+.theme-dark menubutton > button,
+.theme-dark dropdown > button,
+.theme-dark combobox button {
+    background-color: #2C2C2E;
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #3A3A3C;
+    color: #F5F5F7;
+}
+
+.theme-dark button:hover,
+.theme-dark togglebutton:hover,
+.theme-dark menubutton > button:hover,
+.theme-dark dropdown > button:hover,
+.theme-dark combobox button:hover {
+    background-color: #3A3A3C;
+    background-image: none;
+    border-color: #48484A;
+    color: #F5F5F7;
+}
+
+.theme-dark button:active,
+.theme-dark togglebutton:active,
+.theme-dark menubutton > button:active,
+.theme-dark dropdown > button:active,
+.theme-dark combobox button:active {
+    background-color: #48484A;
+    background-image: none;
+    border-color: #5A5A5E;
+    color: #F5F5F7;
+}
+
+.theme-dark button:disabled,
+.theme-dark togglebutton:disabled,
+.theme-dark menubutton > button:disabled,
+.theme-dark dropdown > button:disabled,
+.theme-dark combobox button:disabled {
+    background-color: #232325;
+    background-image: none;
+    box-shadow: none;
+    border-color: #323234;
+    color: #7A7A80;
+    opacity: 1;
+}
+
+.theme-dark button:disabled label,
+.theme-dark togglebutton:disabled label,
+.theme-dark menubutton > button:disabled label,
+.theme-dark dropdown > button:disabled label {
+    color: #7A7A80;
+}
+
+.theme-dark dropdown,
+.theme-dark combobox {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+}
+
+.theme-dark dropdown > button arrow,
+.theme-dark combobox button arrow,
+.theme-dark menubutton > button arrow,
+.theme-dark dropdown image,
+.theme-dark menubutton image {
+    color: #F5F5F7;
+    background-color: transparent;
+}
+
+.theme-dark entry {
+    background-color: #2C2C2E;
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #3A3A3C;
+    color: #F5F5F7;
+}
+
+.theme-dark entry:focus-within,
+.theme-dark entry:focus {
+    border-color: #0A84FF;
+}
+
+.theme-dark spinbutton {
+    background-color: #2C2C2E;
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #3A3A3C;
+    border-radius: 8px;
+    color: #F5F5F7;
+}
+
+.theme-dark spinbutton > text {
+    background-color: transparent;
+    background-image: none;
+    box-shadow: none;
+    border: none;
+    color: #F5F5F7;
+}
+
+.theme-dark spinbutton > button,
+.theme-dark spinbutton button {
+    background-color: #2C2C2E;
+    background-image: none;
+    box-shadow: none;
+    border: none;
+    border-left: 1px solid #3A3A3C;
+    color: #F5F5F7;
+}
+
+.theme-dark spinbutton > button:hover,
+.theme-dark spinbutton button:hover {
+    background-color: #3A3A3C;
+    background-image: none;
+    color: #F5F5F7;
+}
+
+.theme-dark spinbutton > button:disabled,
+.theme-dark spinbutton button:disabled {
+    background-color: #232325;
+    color: #7A7A80;
+}
+
+/* Popovers & menus dropdown */
+.theme-dark popover,
+popover.theme-dark {
+    background-color: transparent;
+    background-image: none;
+}
+
+.theme-dark popover > contents,
+.theme-dark popover contents,
+popover.theme-dark > contents {
+    background-color: #2C2C2E;
+    background-image: none;
+    border: 1px solid #48484A;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    color: #F5F5F7;
+}
+
+.theme-dark popover > arrow,
+popover.theme-dark > arrow {
+    background-color: #2C2C2E;
+    border: 1px solid #48484A;
+}
+
+.theme-dark popover listview,
+.theme-dark popover listview > row,
+.theme-dark popover row {
+    background-color: transparent;
+    background-image: none;
+    color: #F5F5F7;
+}
+
+.theme-dark popover listview > row:selected,
+.theme-dark popover listview > row:hover,
+.theme-dark popover row:selected,
+.theme-dark popover row:hover {
+    background-color: #0A84FF;
+    background-image: none;
+    color: #FFFFFF;
+}
+
+.theme-dark popover listview > row:selected label,
+.theme-dark popover listview > row:hover label,
+.theme-dark popover row:selected label,
+.theme-dark popover row:hover label {
+    color: #FFFFFF;
+    background-color: transparent;
+}
+
+.theme-dark dropdown.lang-dropdown,
+.theme-dark dropdown.lang-dropdown:hover,
+.theme-dark dropdown.lang-dropdown:focus,
+.theme-dark dropdown.lang-dropdown:focus-within {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    padding: 0;
+    outline: none;
+    box-shadow: none;
+}
+
+.theme-dark .lang-dropdown > button,
+.theme-dark .lang-dropdown button {
+    background-color: #2C2C2E;
+    background-image: none;
+    border: 1px solid #3A3A3C;
+    color: #F5F5F7;
+    outline: none;
+    box-shadow: none;
+}
+
+.theme-dark .lang-dropdown > button:hover,
+.theme-dark .lang-dropdown > button:focus,
+.theme-dark .lang-dropdown > button:focus-visible,
+.theme-dark .lang-dropdown button:hover,
+.theme-dark .lang-dropdown button:focus,
+.theme-dark .lang-dropdown button:focus-visible {
+    background-color: #3A3A3C;
+    background-image: none;
+    border-color: #48484A;
+    outline: none;
+    box-shadow: none;
+}
+
+.theme-dark .lang-dropdown button label {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    color: #F5F5F7;
+}
+
+.theme-dark .btn-generer,
+.theme-dark .btn-action,
+.theme-dark .btn-nav,
+.theme-dark .btn-option,
+.theme-dark .btn-algo-solo {
+    background-color: #2C2C2E;
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #3A3A3C;
+    color: #F5F5F7;
+}
+
+.theme-dark .btn-generer label,
+.theme-dark .btn-action label,
+.theme-dark .btn-nav label,
+.theme-dark .btn-option label,
+.theme-dark .btn-algo-solo label {
+    background-color: transparent;
+    color: #F5F5F7;
+}
+
+.theme-dark .btn-generer:hover,
+.theme-dark .btn-action:hover,
+.theme-dark .btn-nav:hover,
+.theme-dark .btn-option:hover,
+.theme-dark .btn-algo-solo:hover {
+    background-color: #3A3A3C;
+    background-image: none;
+    border-color: #48484A;
+}
+
+.theme-dark .btn-generer:active,
+.theme-dark .btn-action:active,
+.theme-dark .btn-nav:active,
+.theme-dark .btn-option:active,
+.theme-dark .btn-algo-solo:active {
+    background-color: #48484A;
+    background-image: none;
+}
+
+.theme-dark .btn-generer:disabled,
+.theme-dark .btn-action:disabled,
+.theme-dark .btn-nav:disabled,
+.theme-dark .btn-option:disabled,
+.theme-dark .btn-algo-solo:disabled {
+    background-color: #232325;
+    background-image: none;
+    border-color: #323234;
+    color: #7A7A80;
+    opacity: 1;
+}
+
+.theme-dark .btn-generer:disabled label,
+.theme-dark .btn-action:disabled label,
+.theme-dark .btn-nav:disabled label,
+.theme-dark .btn-option:disabled label,
+.theme-dark .btn-algo-solo:disabled label {
+    color: #7A7A80;
+}
+
+.theme-dark .btn-stop {
+    background-color: #382A10;
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #B45309;
+}
+
+.theme-dark .btn-stop label {
+    background-color: transparent;
+    color: #FCD34D;
+    font-weight: 700;
+}
+
+.theme-dark .btn-stop:hover {
+    background-color: #4D3812;
+    background-image: none;
+}
+
+.theme-dark .btn-stop:disabled {
+    background-color: #232325;
+    background-image: none;
+    border-color: #323234;
+    opacity: 1;
+}
+
+.theme-dark .btn-stop:disabled label {
+    color: #7A7A80;
+}
+
+.theme-dark .btn-cancel {
+    background-color: #3B1212;
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #DC2626;
+}
+
+.theme-dark .btn-cancel label {
+    background-color: transparent;
+    color: #FCA5A5;
+    font-weight: 700;
+}
+
+.theme-dark .btn-cancel:hover {
+    background-color: #4C1717;
+    background-image: none;
+}
+
+.theme-dark .btn-cancel:disabled {
+    background-color: #232325;
+    background-image: none;
+    border-color: #323234;
+    opacity: 1;
+}
+
+.theme-dark .btn-cancel:disabled label {
+    color: #7A7A80;
+}
+
+.theme-dark .btn-quitter-hdr {
+    background-color: rgba(255, 69, 58, 0.14);
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #FF453A;
+    color: #FF6961;
+}
+
+.theme-dark .btn-quitter-hdr label {
+    background-color: transparent;
+    color: #FF6961;
+}
+
+.theme-dark .btn-quitter-hdr:hover {
+    background-color: rgba(255, 69, 58, 0.28);
+    background-image: none;
+}
+
+.theme-dark .btn-quitter-hdr:hover label {
+    color: #FFFFFF;
+}
+
+.theme-dark .btn-quit-sidebar {
+    background-color: rgba(255, 69, 58, 0.14);
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #FF453A;
+}
+
+.theme-dark .btn-quit-sidebar label {
+    background-color: transparent;
+    color: #FF6961;
+    font-weight: 700;
+}
+
+.theme-dark .btn-quit-sidebar:hover {
+    background-color: rgba(255, 69, 58, 0.28);
+    background-image: none;
+}
+
+.theme-dark .btn-quit-sidebar:hover label {
+    color: #FFFFFF;
+}
+
+.theme-dark .results-table-header,
+.theme-dark .explorer-header {
+    background-color: #1C1C1E;
+    border-color: #3A3A3C;
+    color: #A1A1A6;
+}
+
+.theme-dark .explorer-scrolled {
+    border-color: #3A3A3C;
+    background-color: #2C2C2E;
+}
+
+.theme-dark .results-cell,
+.theme-dark .explorer-cell-val {
+    color: #F5F5F7;
+}
+
+.theme-dark .results-row,
+.theme-dark .explorer-cell-idx,
+.theme-dark .explorer-cell-val {
+    border-color: #2C2C2E;
+}
+
+.theme-dark .time-pill {
+    background-color: #2C2C2E;
+    border-color: #3A3A3C;
+}
+
+.theme-dark .time-pill-name {
+    color: #A1A1A6;
+}
+
+.theme-dark .help-dialog {
+    background-color: #2C2C2E;
+    color: #F5F5F7;
+}
+
+.theme-dark .help-text {
+    color: #F5F5F7;
+}
+
+window.theme-dark.modal-window,
+window.theme-dark.modal-window headerbar,
+window.theme-dark dialog {
+    background-color: #2C2C2E;
+    background-image: none;
+    color: #F5F5F7;
+}
+
+window.theme-dark.modal-window headerbar {
+    background-color: #1E1E20;
+    border-bottom: 1px solid #3A3A3C;
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   PAGE D'ACCUEIL MODERNE (APPLE STYLE)
+   ══════════════════════════════════════════════════════════════════════ */
+.home-scrolled {
+    background-color: #F5F5F7;
+}
+
+.theme-dark .home-scrolled {
+    background-color: #1C1C1E;
+}
+
+.home-logo-img {
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(0, 122, 255, 0.22);
+}
+
+.home-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1D1D1F;
+    letter-spacing: -0.5px;
+}
+
+.theme-dark .home-title {
+    color: #FFFFFF;
+}
+
+.home-subtitle {
+    font-size: 13px;
+    font-weight: 500;
+    color: #6E6E73;
+}
+
+.theme-dark .home-subtitle {
+    color: #A1A1A6;
+}
+
+/* Cartes cliquables 2x2 */
+.home-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5EA;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
+    padding: 16px 18px;
+    transition: all 180ms ease-in-out;
+}
+
+.home-card:hover {
+    background-color: #FAFAFC;
+    border-color: #007AFF;
+    box-shadow: 0 8px 26px rgba(0, 122, 255, 0.14);
+}
+
+.theme-dark .home-card {
+    background-color: #2C2C2E;
+    background-image: none;
+    border: 1px solid #3A3A3C;
+    color: #F5F5F7;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+.theme-dark .home-card:hover {
+    background-color: #3A3A3C;
+    background-image: none;
+    border-color: #0A84FF;
+    box-shadow: 0 8px 26px rgba(10, 132, 255, 0.22);
+}
+
+.theme-dark .home-card:active {
+    background-color: #48484A;
+    background-image: none;
+}
+
+.home-card-icon-box {
+    border-radius: 10px;
+    padding: 8px 10px;
+    min-width: 40px;
+    min-height: 40px;
+}
+
+.icon-blue   { background-color: #EBF5FF; }
+.icon-orange { background-color: #FFF4E6; }
+.icon-green  { background-color: #E8F8EE; }
+.icon-purple { background-color: #F3E8FF; }
+.icon-cyan   { background-color: #E6F7FA; }
+
+.theme-dark .icon-blue   { background-color: #1A304D; }
+.theme-dark .icon-orange { background-color: #422E15; }
+.theme-dark .icon-green  { background-color: #143820; }
+.theme-dark .icon-purple { background-color: #341848; }
+.theme-dark .icon-cyan   { background-color: #133640; }
+
+.home-card-icon {
+    font-size: 20px;
+}
+
+.home-card-badge {
+    font-size: 10.5px;
+    font-weight: 700;
+    border-radius: 6px;
+    padding: 3px 8px;
+}
+
+.badge-green {
+    background-color: #E8F8EE;
+    color: #34C759;
+    border: 1px solid #C5F0D2;
+}
+
+.badge-orange {
+    background-color: #FFF4E6;
+    color: #FF9500;
+    border: 1px solid #FFE4B8;
+}
+
+.badge-purple {
+    background-color: #F3E8FF;
+    color: #AF52DE;
+    border: 1px solid #E2C9FB;
+}
+
+.theme-dark .badge-green {
+    background-color: #143820;
+    color: #34C759;
+    border-color: #1E4D2C;
+}
+
+.theme-dark .badge-orange {
+    background-color: #422E15;
+    color: #FF9500;
+    border-color: #5E3D18;
+}
+
+.theme-dark .badge-purple {
+    background-color: #341848;
+    color: #BF5AF2;
+    border-color: #4C2366;
+}
+
+.home-card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #1D1D1F;
+}
+
+.theme-dark .home-card-title {
+    color: #F5F5F7;
+}
+
+.home-card-desc {
+    font-size: 11.5px;
+    color: #6E6E73;
+    line-height: 1.45;
+}
+
+.theme-dark .home-card-desc {
+    color: #A1A1A6;
+}
+
+.home-card-action {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #007AFF;
+}
+
+.theme-dark .home-card-action {
+    color: #4DA3FF;
+}
+
+/* Actions globales en bas d'accueil */
+.home-btn-secondary {
+    background-color: #FFFFFF;
+    border: 1px solid #D2D2D7;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 7px 18px;
+    min-height: 32px;
+}
+
+.home-btn-secondary:hover {
+    background-color: #F5F5F7;
+    border-color: #86868B;
+}
+
+.home-btn-infos {
+    color: #007AFF;
+}
+
+.home-btn-infos label {
+    color: #007AFF;
+}
+
+.home-btn-quit {
+    color: #FF3B30;
+    border-color: #FFD5D2;
+}
+
+.home-btn-quit label {
+    color: #FF3B30;
+}
+
+.home-btn-quit:hover {
+    background-color: #FF3B30;
+    border-color: #FF3B30;
+}
+
+.home-btn-quit:hover label {
+    color: #FFFFFF;
+}
+
+.theme-dark .home-btn-secondary {
+    background-color: #2C2C2E;
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #3A3A3C;
+    color: #F5F5F7;
+}
+
+.theme-dark .home-btn-secondary:hover {
+    background-color: #3A3A3C;
+    background-image: none;
+    border-color: #48484A;
+}
+
+.theme-dark .home-btn-infos label {
+    background-color: transparent;
+    color: #4DA3FF;
+}
+
+.theme-dark .home-btn-quit {
+    background-color: rgba(255, 69, 58, 0.14);
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #FF453A;
+}
+
+.theme-dark .home-btn-quit label {
+    background-color: transparent;
+    color: #FF6961;
+}
+
+.theme-dark .home-btn-quit:hover {
+    background-color: rgba(255, 69, 58, 0.28);
+    background-image: none;
+    border-color: #FF453A;
+}
+
+.theme-dark .home-btn-quit:hover label {
+    color: #FFFFFF;
+}
+
+/* Bouton Retour Accueil dans Header */
+.btn-nav-home {
+    background-color: #EBF5FF;
+    border: 1px solid #007AFF;
+    color: #007AFF;
+    font-weight: 700;
+}
+
+.btn-nav-home label {
+    color: #007AFF;
+    font-weight: 700;
+}
+
+.btn-nav-home:hover {
+    background-color: #007AFF;
+}
+
+.btn-nav-home:hover label {
+    color: #FFFFFF;
+}
+
+.theme-dark .btn-nav-home {
+    background-color: #1A304D;
+    border: 1px solid #0A84FF;
+    color: #0A84FF;
+}
+
+.theme-dark .btn-nav-home label {
+    color: #0A84FF;
+}
+
+.theme-dark .btn-nav-home:hover {
+    background-color: #0A84FF;
+}
+
+.theme-dark .btn-nav-home:hover label {
+    color: #FFFFFF;
+}
+
+/* Carte écran d'attente (WIP Module) */
+.wip-module-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5EA;
+    border-radius: 16px;
+    padding: 40px 36px;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.04);
+}
+
+.theme-dark .wip-module-card {
+    background-color: #2C2C2E;
+    border-color: #38383A;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.3);
+}
+
+.wip-icon {
+    font-size: 48px;
+}
+
+.wip-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1D1D1F;
+}
+
+.theme-dark .wip-title {
+    color: #FFFFFF;
+}
+
+.wip-badge {
+    background-color: #FFF4E6;
+    color: #FF9500;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 6px;
+    padding: 3px 10px;
+    border: 1px solid #FFE4B8;
+}
+
+.theme-dark .wip-badge {
+    background-color: #422E15;
+    color: #FF9500;
+    border-color: #5E3D18;
+}
+
+.wip-desc {
+    font-size: 13px;
+    color: #6E6E73;
+    line-height: 1.5;
+}
+
+.theme-dark .wip-desc {
+    color: #AEAEB2;
+}
+
+.btn-wip-back {
+    background-color: #007AFF;
+    border-radius: 8px;
+    padding: 8px 22px;
+}
+
+.btn-wip-back label {
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.btn-wip-back:hover {
+    background-color: #0062CC;
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   MODULE LISTES CHAÎNÉES — STYLES & BARRE D'INFOS
+   ══════════════════════════════════════════════════════════════════════ */
+.listes-info-bar {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5EA;
+    border-radius: 10px;
+    padding: 6px 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.theme-dark .listes-info-bar {
+    background-color: #242426;
+    border-color: #38383A;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.tree-sequences-bar {
+    background-color: #F7F7FA;
+    border: 1px solid #E5E5EA;
+    border-radius: 10px;
+    padding: 6px 12px;
+}
+
+.theme-dark .tree-sequences-bar {
+    background-color: #1F1F22;
+    border-color: #38383A;
+}
+
+.tree-seq-key {
+    font-size: 11px;
+    font-weight: 700;
+    color: #6E6E73;
+    min-width: 78px;
+}
+
+.theme-dark .tree-seq-key {
+    color: #AEAEB2;
+}
+
+.tree-seq-val {
+    font-family: "SF Mono", "Consolas", monospace;
+    font-size: 11.5px;
+    font-weight: 500;
+    color: #1D1D1F;
+}
+
+.theme-dark .tree-seq-val {
+    color: #F5F5F7;
+}
+
+.badge-stat-n {
+    background-color: #F2F2F7;
+    color: #1D1D1F;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 6px;
+    padding: 3px 10px;
+    border: 1px solid #E5E5EA;
+}
+
+.theme-dark .badge-stat-n {
+    background-color: #2C2C2E;
+    color: #FFFFFF;
+    border-color: #38383A;
+}
+
+.badge-complexity {
+    font-size: 11px;
+    font-weight: 800;
+    border-radius: 6px;
+    padding: 3px 10px;
+}
+
+.badge-o1 {
+    background-color: #E8F8EE;
+    color: #34C759;
+    border: 1px solid #C8EED4;
+}
+
+.theme-dark .badge-o1 {
+    background-color: #14351F;
+    color: #34C759;
+    border-color: #1F5530;
+}
+
+.badge-on {
+    background-color: #FFF4E6;
+    color: #FF9500;
+    border: 1px solid #FFE4B8;
+}
+
+.theme-dark .badge-on {
+    background-color: #422E15;
+    color: #FF9500;
+    border-color: #5E3D18;
+}
+
+.badge-idle {
+    background-color: #F2F2F7;
+    color: #6E6E73;
+    border: 1px solid #E5E5EA;
+}
+
+.theme-dark .badge-idle {
+    background-color: #2C2C2E;
+    color: #AEAEB2;
+    border-color: #38383A;
+}
+
+.badge-stat-msg {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #6E6E73;
+}
+
+.theme-dark .badge-stat-msg {
+    color: #AEAEB2;
+}
+
+.btn-action-primary {
+    background-color: #007AFF;
+    border: 1px solid #0066D6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 5px 10px;
+}
+
+.btn-action-primary label {
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.btn-action-primary:hover {
+    background-color: #0066D6;
+}
+
+.btn-action-primary:disabled {
+    background-color: #D2D2D7;
+    border-color: #C7C7CC;
+    opacity: 0.65;
+}
+
+.btn-action-primary:disabled label {
+    color: #86868B;
+}
+
+.btn-action:disabled {
+    opacity: 0.5;
+}
+
+.btn-stop:disabled {
+    opacity: 0.45;
+}
+
+.btn-action-delete {
+    background-color: #FFF2F2;
+    border: 1px solid #FFD2D2;
+}
+
+.btn-action-delete:disabled {
+    opacity: 0.48;
+}
+
+.btn-action-delete label {
+    color: #FF3B30;
+    font-weight: 700;
+}
+
+.btn-action-delete:hover {
+    background-color: #FF3B30;
+}
+
+.btn-action-delete:hover label {
+    color: #FFFFFF;
+}
+
+.theme-dark .btn-action-delete {
+    background-color: rgba(255, 69, 58, 0.14);
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #FF453A;
+}
+
+.theme-dark .btn-action-delete:disabled {
+    background-color: #232325;
+    background-image: none;
+    border-color: #323234;
+    opacity: 1;
+}
+
+.theme-dark .btn-action-delete:disabled label {
+    color: #7A7A80;
+}
+
+.theme-dark .btn-action-primary {
+    background-color: #0A84FF;
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #0A84FF;
+    color: #FFFFFF;
+}
+
+.theme-dark .btn-action-primary label {
+    background-color: transparent;
+    color: #FFFFFF;
+}
+
+.theme-dark .btn-action-primary:hover {
+    background-color: #409CFF;
+    background-image: none;
+    border-color: #409CFF;
+}
+
+.theme-dark .btn-action-primary:disabled {
+    background-color: #232325;
+    background-image: none;
+    border-color: #323234;
+    opacity: 1;
+}
+
+.theme-dark .btn-action-primary:disabled label {
+    color: #7A7A80;
+}
+
+.theme-dark .btn-action-delete label {
+    background-color: transparent;
+    color: #FF6961;
+}
+
+.theme-dark .btn-action-delete:hover {
+    background-color: rgba(255, 69, 58, 0.28);
+    background-image: none;
+}
+
+.theme-dark .btn-action-delete:hover label {
+    color: #FFFFFF;
+}
+
+.theme-dark .btn-lancer {
+    background-color: #0A84FF;
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #0A84FF;
+    color: #FFFFFF;
+}
+
+.theme-dark .btn-lancer:hover {
+    background-color: #409CFF;
+    background-image: none;
+    border-color: #409CFF;
+}
+
+.theme-dark .btn-lancer:disabled {
+    background-color: #232325;
+    background-image: none;
+    border-color: #323234;
+    color: #7A7A80;
+}
+
+.theme-dark .btn-lancer:disabled label {
+    color: #7A7A80;
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   SÉLECTEUR SEGMENTÉ DU VOLET CENTRAL (COURBES vs HISTOGRAMME SONORE)
+   ══════════════════════════════════════════════════════════════════════ */
+.view-selector-container {
+    background-color: transparent;
+    margin-bottom: 6px;
+}
+
+.segmented-control {
+    background-color: #E5E5EA;
+    border-radius: 9px;
+    padding: 3px;
+    border: 1px solid #D1D1D6;
+}
+
+.theme-dark .segmented-control {
+    background-color: #2C2C2E;
+    border-color: #38383A;
+}
+
+.segmented-btn {
+    background: transparent;
+    border: none;
+    border-radius: 7px;
+    color: #6E6E73;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 14px;
+    transition: all 150ms ease-out;
+}
+
+.segmented-btn label {
+    color: #6E6E73;
+    font-weight: 700;
+}
+
+.segmented-btn:hover label {
+    color: #1D1D1F;
+}
+
+.theme-dark .segmented-btn label {
+    color: #8E8E93;
+}
+
+.theme-dark .segmented-btn:hover label {
+    color: #FFFFFF;
+}
+
+.segmented-btn-active {
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.segmented-btn-active label {
+    color: #007AFF;
+    font-weight: 800;
+}
+
+.theme-dark .segmented-btn-active {
+    background-color: #3A3A3C;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.theme-dark .segmented-btn-active label {
+    color: #0A84FF;
+    font-weight: 800;
+}
+
+/* Bouton bascule du son (Bip audio) */
+.btn-sound-toggle {
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border: 1px solid transparent;
+}
+
+.sound-active {
+    background-color: #E8F8EE;
+    border: 1px solid #34C759;
+}
+
+.sound-active label {
+    color: #34C759;
+    font-weight: 700;
+}
+
+.theme-dark .sound-active,
+.theme-dark .btn-sound-toggle:checked {
+    background-color: rgba(48, 209, 88, 0.18);
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #30D158;
+}
+
+.theme-dark .sound-active label,
+.theme-dark .btn-sound-toggle:checked label {
+    background-color: transparent;
+    color: #30D158;
+}
+
+.sound-muted {
+    background-color: #F2F2F7;
+    border: 1px solid #D1D1D6;
+}
+
+.sound-muted label {
+    color: #8E8E93;
+    font-weight: 700;
+}
+
+.theme-dark .sound-muted {
+    background-color: #2C2C2E;
+    background-image: none;
+    box-shadow: none;
+    border: 1px solid #3A3A3C;
+}
+
+.theme-dark .sound-muted label {
+    background-color: transparent;
+    color: #A1A1A6;
+}

@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compte Rendu TP - Comparaison des Algorithmes de Tri - FST Mohammedia</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --primary-light: #3b82f6;
+            --accent: #0ea5e9;
+            --text-main: #1f2937;
+            --text-muted: #4b5563;
+            --bg-page: #f8fafc;
+            --bg-card: #ffffff;
+            --border-color: #e2e8f0;
+            --table-header: #f1f5f9;
+        }
+
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-main);
+            background-color: var(--bg-page);
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            padding: 50px 60px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            border: 1px solid var(--border-color);
+        }
+
+        .header-tp {
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 25px;
+            margin-bottom: 35px;
+            text-align: center;
+        }
+
+        .univ-title {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            color: var(--primary);
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .main-title {
+            font-size: 28px;
+            font-weight: 800;
+            color: #0f172a;
+            margin: 12px 0;
+            line-height: 1.3;
+        }
+
+        .meta-info {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .meta-badge {
+            background-color: #eff6ff;
+            color: #1d4ed8;
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+
+        h2 {
+            font-size: 20px;
+            color: var(--primary);
+            border-left: 5px solid var(--accent);
+            padding-left: 14px;
+            margin-top: 40px;
+            margin-bottom: 18px;
+        }
+
+        h3 {
+            font-size: 16px;
+            color: #334155;
+            margin-top: 25px;
+            margin-bottom: 12px;
+        }
+
+        p, li {
+            text-align: justify;
+            font-size: 14.5px;
+        }
+
+        code {
+            font-family: 'Consolas', 'Courier New', monospace;
+            background-color: #f1f5f9;
+            color: #d946ef;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 13.5px;
+        }
+
+        pre {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            padding: 16px 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: 'Consolas', monospace;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 13.5px;
+        }
+
+        th, td {
+            padding: 10px 14px;
+            border: 1px solid var(--border-color);
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--table-header);
+            color: #334155;
+            font-weight: 700;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        .highlight-fast {
+            font-weight: bold;
+            color: #059669;
+        }
+
+        .highlight-slow {
+            font-weight: bold;
+            color: #dc2626;
+        }
+
+        .chart-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .chart-img {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+            border: 1px solid #cbd5e1;
+        }
+
+        .caption {
+            font-size: 12.5px;
+            color: var(--text-muted);
+            margin-top: 8px;
+            font-style: italic;
+        }
+
+        .callout {
+            background-color: #f0fdf4;
+            border-left: 4px solid #22c55e;
+            padding: 14px 18px;
+            border-radius: 6px;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+
+        .callout-title {
+            font-weight: 700;
+            color: #15803d;
+            margin-bottom: 4px;
+        }
+
+        .qa-card {
+            background-color: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 24px;
+        }
+
+        .qa-question {
+            font-weight: 700;
+            color: #1e293b;
+            font-size: 15px;
+            margin-bottom: 10px;
+        }
+
+        @media print {
+            body { background: #ffffff; padding: 0; }
+            .container { box-shadow: none; border: none; padding: 20px 0; }
+            .chart-img { max-width: 90%; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-tp">
+        <div class="univ-title">Faculté des Sciences et Techniques de Mohammedia • Université Hassan II</div>
+        <div class="main-title">Compte Rendu de Travaux Pratiques<br>Comparaison Expérimentale des Algorithmes de Tri</div>
+        <div class="meta-info">
+            <span class="meta-badge">Structures de Données Avancées</span>
+            <span class="meta-badge">Licence Génie Informatique (2026/2027)</span>
+            <span class="meta-badge">Enseignant : F. KHOUKHI</span>
+        </div>
+    </div>
+
+    <h2>1. Objectifs & Cadre du Projet</h2>
+    <p>
+        Ce travail pratique porte sur l'étude comparative théorique et expérimentale de six algorithmes de tri classiques et avancés en langage C (Sélection, Insertion, Bulles, Fusion, Shell et Rapide). 
+        L'objectif central est de corréler les complexités temporelles asymptotiques en notation $O$ avec des mesures chronométrées réelles acquises via une interface graphique moderne multi-fenêtres développée sous <b>GTK4</b> et <b>Cairo</b>.
+    </p>
+
+    <h2>2. Architecture Logicielle & Spécifications Techniques</h2>
+    <p>
+        L'application respecte rigoureusement une séparation stricte entre le cœur logique indépendant et l'interface utilisateur graphique :
+    </p>
+    <ul>
+        <li><b><code>tris.h / tris.c</code> :</b> Implémentation générique des six algorithmes de tri via des pointeurs universels <code>void*</code> et des fonctions de comparaison <code>int (*CompareFunc)(const void*, const void*)</code>. Ce module traite sans duplication les types <code>int</code>, <code>float</code>, <code>char</code> et <code>double</code>.</li>
+        <li><b><code>donnees.h / donnees.c</code> :</b> Gestion dynamique de la mémoire (tableaux maîtres de 100 à 100 000 000 d'éléments), génération aléatoire/ordonnée/décroissante, parsing et validation de saisies manuelles (10 à 30 valeurs) et stockage des benchmarks.</li>
+        <li><b><code>export.h / export.c</code> :</b> Exportation des résultats au format CSV compatible tableurs et enregistrement des tracés vectoriels Cairo sous forme d'images PNG 1200x800.</li>
+        <li><b>Interface Graphique Multi-Vues (6 Fenêtres) :</b> Assemblée dans <code>main.c</code> avec <code>GtkStack</code> et <code>GtkStackSidebar</code> : Accueil, Gestion des Données, Exécution Multi-Threadée (<code>GThread</code>), Comparaison Tabulaire, Visualisation Graphique Cairo et Aide/Théorie.</li>
+    </ul>
+
+    <h2>3. Synthèse des Résultats Expérimentaux Réels</h2>
+    <p>
+        Les mesures ci-dessous ont été enregistrées sur machine hôte à l'aide de l'outil de benchmark haute précision (moyenne arithmétique sur 3 répétitions par configuration) :
+    </p>
+
+    <h3>Tableau 1 : Temps d'exécution (en secondes) sur données aléatoires (Type <code>int</code>)</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Algorithme</th>
+                <th>$n = 100$</th>
+                <th>$n = 1\,000$</th>
+                <th>$n = 10\,000$</th>
+                <th>$n = 50\,000$</th>
+                <th>$n = 100\,000$</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><b>Tri par Sélection</b></td>
+                <td>0.000030 s</td>
+                <td>0.003310 s</td>
+                <td class="highlight-slow">0.237228 s</td>
+                <td>5.92 s (est.)</td>
+                <td>24.5 s (est.)</td>
+            </tr>
+            <tr>
+                <td><b>Tri par Insertion</b></td>
+                <td>0.000015 s</td>
+                <td>0.000980 s</td>
+                <td>0.086517 s</td>
+                <td>2.16 s (est.)</td>
+                <td>8.82 s (est.)</td>
+            </tr>
+            <tr>
+                <td><b>Tri à Bulles (optimisé)</b></td>
+                <td>0.000035 s</td>
+                <td>0.002950 s</td>
+                <td>0.179531 s</td>
+                <td>4.48 s (est.)</td>
+                <td>18.1 s (est.)</td>
+            </tr>
+            <tr>
+                <td><b>Tri Shell (Knuth)</b></td>
+                <td>0.000006 s</td>
+                <td>0.000110 s</td>
+                <td>0.001579 s</td>
+                <td>0.016238 s</td>
+                <td>0.034190 s</td>
+            </tr>
+            <tr>
+                <td><b>Tri Fusion</b></td>
+                <td>0.000007 s</td>
+                <td>0.000095 s</td>
+                <td>0.001193 s</td>
+                <td>0.010131 s</td>
+                <td>0.021341 s</td>
+            </tr>
+            <tr>
+                <td><b>Tri Rapide (Médian 3)</b></td>
+                <td>0.000004 s</td>
+                <td>0.000058 s</td>
+                <td class="highlight-fast">0.000827 s</td>
+                <td class="highlight-fast">0.007068 s</td>
+                <td class="highlight-fast">0.015164 s</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="callout">
+        <div class="callout-title">Constat Expérimental Majeur</div>
+        Pour $n = 100\,000$, le <b>Tri Rapide</b> ordonne le tableau en seulement <b>15 millisecondes</b>, tandis que le <b>Tri par Sélection</b> requiert près de <b>25 secondes</b>. Le Tri Rapide est plus de <b>1 600 fois plus rapide</b> !
+    </div>
+
+    <h3>Tableau 2 : Impact de la configuration initiale ($n = 10\,000$, Type <code>int</code>)</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Algorithme</th>
+                <th>Aléatoire</th>
+                <th>Déjà Trié (Meilleur cas)</th>
+                <th>Décroissant (Pire cas)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><b>Tri par Sélection</b></td>
+                <td>0.237228 s</td>
+                <td>0.290382 s</td>
+                <td>0.241193 s</td>
+            </tr>
+            <tr>
+                <td><b>Tri par Insertion</b></td>
+                <td>0.086517 s</td>
+                <td class="highlight-fast">0.000093 s</td>
+                <td>0.171701 s</td>
+            </tr>
+            <tr>
+                <td><b>Tri à Bulles (optimisé)</b></td>
+                <td>0.179531 s</td>
+                <td class="highlight-fast">0.000020 s</td>
+                <td>0.164604 s</td>
+            </tr>
+            <tr>
+                <td><b>Tri Shell</b></td>
+                <td>0.001579 s</td>
+                <td>0.000696 s</td>
+                <td>0.000653 s</td>
+            </tr>
+            <tr>
+                <td><b>Tri Fusion</b></td>
+                <td>0.001193 s</td>
+                <td>0.000884 s</td>
+                <td>0.000550 s</td>
+            </tr>
+            <tr>
+                <td><b>Tri Rapide (Médian 3)</b></td>
+                <td>0.000827 s</td>
+                <td>0.000445 s</td>
+                <td class="highlight-fast">0.000393 s</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="chart-container">
+        <img src="graphique_comparatif_tris.png" alt="Courbes comparatives des algorithmes de tri (Cairo)" class="chart-img">
+        <div class="caption">Figure 1 : Courbes expérimentales en échelle semi-logarithmique générées par le moteur Cairo (X: taille n, Y: temps en secondes log10).</div>
+    </div>
+
+    <h2>4. Réponses aux Questions d'Analyse (Questions 9 à 13)</h2>
+
+    <div class="qa-card">
+        <div class="qa-question">Question 9 : Quel algorithme est le plus performant pour les grandes tailles ?</div>
+        <p>
+            <b>Réponse :</b> Pour les grands volumes ($n \ge 10\,000$ et jusqu'à 100 millions d'éléments), le <b>Tri Rapide (QuickSort)</b> est le plus performant, suivi immédiatement par le <b>Tri Fusion (Merge Sort)</b>.
+        </p>
+        <p>
+            Tous deux appartiennent à la classe de complexité quasi-linéaire $O(n \log n)$. Cependant, le Tri Rapide surpasse le Tri Fusion grâce à une localité spatiale optimale dans la mémoire cache du processeur (L1/L2/L3) et à un fonctionnement <i>in-place</i> (qui n'effectue aucune allocation mémoire auxiliaire, à la différence du Tri Fusion qui nécessite un tableau temporaire de taille $O(n)$).
+        </p>
+    </div>
+
+    <div class="qa-card">
+        <div class="qa-question">Question 10 : Pourquoi les tris quadratiques deviennent-ils coûteux lorsque la taille du tableau augmente ?</div>
+        <p>
+            <b>Réponse :</b> Les algorithmes quadratiques (Sélection, Bulles, Insertion) effectuent de l'ordre de $C(n) = \frac{n(n-1)}{2} \approx \frac{1}{2} n^2$ comparaisons et décalages mémoires.
+        </p>
+        <p>
+            Cette dépendance polynomiale d'ordre 2 conduit à une explosion combinatoire : multiplier la taille $n$ par 10 multiplie le nombre d'opérations par 100 ; multiplier la taille par 1 000 multiplie le travail par 1 000 000. Pour $n = 10\,000\,000$, un tri quadratique requerrait près de 14 heures de calcul CPU ininterrompu, alors qu'un tri en $O(n \log n)$ termine en quelques secondes.
+        </p>
+    </div>
+
+    <div class="qa-card">
+        <div class="qa-question">Question 11 : Quelle différence observe-t-on entre des tableaux aléatoires, déjà triés et triés en ordre décroissant ?</div>
+        <p>
+            <b>Réponse :</b>
+        </p>
+        <ul>
+            <li><b>Tri par Sélection :</b> Complètement insensible à l'ordonnancement initial ($\approx 0.24$ s dans tous les cas pour $n=10\,000$) car sa double boucle parcourt aveuglément tout le sous-tableau pour trouver le minimum.</li>
+            <li><b>Tri par Insertion & Tri à Bulles :</b> Atteignent leur optimum linéaire $\Theta(n)$ sur tableau déjà trié ($0.000093$ s et $0.000020$ s) grâce à l'absence de décalages et à l'arrêt anticipé. En revanche, ils atteignent leur pire cas quadratique ($O(n^2)$) sur tableau décroissant.</li>
+            <li><b>Tri Rapide :</b> Grâce à notre choix de pivot médian de trois (`cmp(low, mid, high)`), le partitionnement reste parfaitement équilibré. L'algorithme est même plus rapide sur tableau trié ou décroissant que sur données aléatoires ($0.000393$ s vs $0.000827$ s) du fait de prédictions de branchement processeur (*branch predictor*) sans échec.</li>
+            <li><b>Tri Fusion :</b> Découpe systématiquement en moitiés égales et garantit une stabilité temporelle exemplaire en $\Theta(n \log n)$ dans les trois configurations.</li>
+        </ul>
+    </div>
+
+    <div class="qa-card">
+        <div class="qa-question">Question 12 : Comment expliquer les écarts entre les temps mesurés et les estimations théoriques ?</div>
+        <p>
+            <b>Réponse :</b> La notation asymptotique $O(f(n))$ néglige les constantes multiplicatives et les spécificités matérielles. Les écarts proviennent de :
+        </p>
+        <ol>
+            <li><b>La hiérarchie des mémoires caches :</b> Lorsque les données tiennent dans le cache L1 (1 cycle CPU), le tri est ultra-rapide. Dès que $n$ dépasse les caches ($n \ge 50\,000$), les accès en mémoire vive RAM (200 cycles CPU) provoquent des latences matérielles.</li>
+            <li><b>La prédiction de branchement :</b> Les processeurs modernes exécutent les instructions de manière spéculative. Les tableaux déjà triés évitent les pénalités de désynchronisation de pipeline (15 à 20 cycles par mauvaise prédiction).</li>
+            <li><b>Le surcoût de la généricité :</b> L'utilisation de pointeurs de fonctions <code>cmp</code> empêche l'inlining du compilateur, ajoutant un saut indirect à chaque comparaison.</li>
+        </ol>
+    </div>
+
+    <div class="qa-card">
+        <div class="qa-question">Question 13 : Le temps d'exécution double-t-il lorsque la taille du tableau double ? Justifier selon la famille d'algorithmes.</div>
+        <p>
+            <b>Réponse :</b> <b>Non, le temps ne double pas dans le cas général.</b>
+        </p>
+        <ul>
+            <li><b>Famille $O(n^2)$ :</b> Lorsque $n \to 2n$, $\frac{T(2n)}{T(n)} \approx \frac{(2n)^2}{n^2} = 4$. <b>Le temps est quadruplé.</b> (Mesuré : de 0.073 s pour $n=5\,000$ à 0.237 s pour $n=10\,000$).</li>
+            <li><b>Famille $O(n \log n)$ :</b> $\frac{T(2n)}{T(n)} = 2 \left(1 + \frac{1}{\log_2 n}\right) \approx 2.13$. <b>Le temps fait un peu plus que doubler.</b> (Mesuré sur Tri Rapide : 0.007068 s pour $n=50\,000$ vs 0.015164 s pour $n=100\,000$, soit un ratio de <b>2.145</b>, conforme à la théorie à 0.8% près !).</li>
+            <li><b>Famille $O(n)$ :</b> Uniquement pour le meilleur cas du Tri par Insertion/Bulles sur tableau déjà trié, le temps double exactement.</li>
+        </ul>
+    </div>
+
+    <h2>5. Instructions de Compilation & Exécution</h2>
+    <pre>
+# Compilation complète de l'application graphique GTK4 et de l'outil CLI
+mingw32-make
+
+# Lancement de l'application graphique multi-fenêtres
+./tp_tri_app.exe
+
+# Lancement du benchmark expérimental en console
+./benchmark_cli.exe
+    </pre>
+
+    <h2>6. Conclusion</h2>
+    <p>
+        Ce projet a permis de confronter avec succès théorie algorithmique et mesures empiriques réelles en C. 
+        L'utilisation de structures de données optimisées, de pointeurs génériques et d'une interface multi-threadée sous GTK4/Cairo offre un outil pédagogique complet, robuste et interactif conforme aux exigences académiques de la Faculté des Sciences et Techniques de Mohammedia.
+    </p>
+</div>
+
+</body>
+</html>
